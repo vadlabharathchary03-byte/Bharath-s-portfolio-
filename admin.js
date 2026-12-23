@@ -100,47 +100,31 @@ function initAdminCanvas() {
     let animationFrameId = null;
     let mouse = { x: null, y: null, targetX: 0, targetY: 0, curX: 0, curY: 0 };
 
-    // Rich Light-Theme Palettes (Tailored for high clarity on light backgrounds)
+    // Portfolio-matched Dark Obsidian, Silver & Crimson Palettes
     const PALETTES = [
         {
-            name: 'sky',
-            highlight: '#7dd3fc',
-            base: '#0284c7',
-            dark: '#0369a1',
-            shadow: 'rgba(2, 132, 199, 0.22)',
-            glow: 'rgba(14, 165, 233, 0.16)'
+            name: 'obsidian',
+            highlight: '#d7dce5',
+            base: '#4a505e',
+            dark: '#161820',
+            shadow: 'rgba(0, 0, 0, 0.45)',
+            glow: 'rgba(255, 255, 255, 0.08)'
         },
         {
-            name: 'violet',
-            highlight: '#c4b5fd',
-            base: '#7c3aed',
-            dark: '#5b21b6',
-            shadow: 'rgba(124, 58, 237, 0.20)',
-            glow: 'rgba(139, 92, 246, 0.16)'
+            name: 'crimson',
+            highlight: '#ff4852',
+            base: '#b30b14',
+            dark: '#380509',
+            shadow: 'rgba(229, 9, 20, 0.28)',
+            glow: 'rgba(229, 9, 20, 0.16)'
         },
         {
-            name: 'amber',
-            highlight: '#fcd34d',
-            base: '#ea580c',
-            dark: '#c2410c',
-            shadow: 'rgba(234, 88, 12, 0.22)',
-            glow: 'rgba(249, 115, 22, 0.16)'
-        },
-        {
-            name: 'emerald',
-            highlight: '#6ee7b7',
-            base: '#059669',
-            dark: '#047857',
-            shadow: 'rgba(5, 150, 105, 0.20)',
-            glow: 'rgba(16, 185, 129, 0.16)'
-        },
-        {
-            name: 'rose',
-            highlight: '#fda4af',
-            base: '#e11d48',
-            dark: '#9f1239',
-            shadow: 'rgba(225, 29, 72, 0.20)',
-            glow: 'rgba(244, 63, 94, 0.16)'
+            name: 'silver',
+            highlight: '#f5f5f7',
+            base: '#7d8491',
+            dark: '#232732',
+            shadow: 'rgba(0, 0, 0, 0.4)',
+            glow: 'rgba(184, 190, 201, 0.12)'
         }
     ];
 
@@ -197,7 +181,7 @@ function initAdminCanvas() {
             this.offsetY = 0;
             this.targetOffsetX = 0;
             this.targetOffsetY = 0;
-            this.opacity = Math.random() * 0.22 + 0.55; // Crisp vibrant visibility in light theme
+            this.opacity = Math.random() * 0.22 + 0.42; // Crisp dark-mode editorial contrast
         }
 
         update(time) {
@@ -626,9 +610,9 @@ function initAdminApp() {
         if (list.length === 0) {
             textEl.innerHTML = 'Live Sync Active &bull; <strong>0 inquiries</strong> recorded';
         } else if (list.length === 1) {
-            textEl.innerHTML = '<strong style="color: #0284c7;">1 Client Inquiry</strong> recorded &bull; Sign in to view details';
+            textEl.innerHTML = '<strong style="color: #ff2531;">1 Client Inquiry</strong> recorded &bull; Sign in to view details';
         } else {
-            textEl.innerHTML = `<strong style="color: #0284c7;">${list.length} Client Inquiries</strong> recorded &bull; Sign in to view details`;
+            textEl.innerHTML = `<strong style="color: #ff2531;">${list.length} Client Inquiries</strong> recorded &bull; Sign in to view details`;
         }
     };
     window.updateLoginIndicator = updateLoginIndicator;
