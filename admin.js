@@ -581,7 +581,6 @@ function initAdminApp() {
 
     const loginForm = document.getElementById('adminLoginForm');
     const loginError = document.getElementById('loginErrorAlert');
-    const quickFillBtn = document.getElementById('loginQuickFillBtn');
     const togglePassBtn = document.getElementById('toggleLoginPass');
     const passInput = document.getElementById('adminPassword');
     const eyeShow = document.getElementById('eyeShow');
@@ -596,9 +595,10 @@ function initAdminApp() {
 
     function checkAuthState() {
         const user = getStoredAuth();
-        if (user) {
+        if (user && user.toLowerCase() === 'bharath__1') {
             showDashboard();
         } else {
+            if (user) clearStoredAuth();
             showLogin();
         }
     }
@@ -646,18 +646,6 @@ function initAdminApp() {
         });
     }
 
-    // Quick Fill Demo
-    if (quickFillBtn) {
-        quickFillBtn.addEventListener('click', () => {
-            const u = document.getElementById('adminUsername');
-            const p = document.getElementById('adminPassword');
-            if (u) u.value = 'admin';
-            if (p) p.value = 'admin123';
-            if (loginError) loginError.style.display = 'none';
-            if (p) p.focus();
-        });
-    }
-
     // Login Form Submit
     if (loginForm) {
         loginForm.addEventListener('submit', (e) => {
@@ -666,10 +654,7 @@ function initAdminApp() {
             const p = (document.getElementById('adminPassword')?.value || '').trim();
             const rem = document.getElementById('adminRemember')?.checked ?? true;
 
-            const isValid = (
-                (u.toLowerCase() === 'bharath8635' && p === 'Vadla@') ||
-                (u.toLowerCase() === 'admin' && (p === 'admin123' || p === 'Vadla@'))
-            );
+            const isValid = (u.toLowerCase() === 'bharath__1' && p === 'Vadla@8635');
 
             if (isValid) {
                 setStoredAuth(u, rem);
