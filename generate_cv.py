@@ -153,9 +153,9 @@ def create_cv(filename):
     story.append(Paragraph("PROFESSIONAL SUMMARY", section_heading))
     story.append(Paragraph(
         "Aspiring and versatile <b>Full Stack Developer</b> focused on building modern, scalable, end-to-end web applications. "
-        "Strong foundation in responsive frontend interfaces (HTML5, CSS3, JavaScript ES6+, React) alongside server-side development, "
-        "RESTful APIs, and database management. Passionate about clean architecture, seamless user experiences, "
-        "high performance, and continuously learning emerging full-stack web technologies.",
+        "Strong foundation in responsive frontend interfaces (HTML5, CSS3, JavaScript ES6+, Bootstrap) alongside Python programming, "
+        "server-side development, and RESTful APIs. Passionate about clean architecture, seamless user experiences, "
+        "high performance, and continuously learning emerging full-stack and AI web technologies.",
         body_style
     ))
     story.append(Spacer(1, 4))
@@ -166,11 +166,11 @@ def create_cv(filename):
     skills_data = [
         [
             Paragraph("<b>Frontend Core:</b>", body_style),
-            Paragraph("HTML5, Semantic Web, CSS3, Flexbox, CSS Grid, JavaScript (ES6+), Responsive Web Design", body_style)
+            Paragraph("HTML5, Semantic Web, CSS3, Flexbox, CSS Grid, JavaScript (ES6+), Bootstrap 5, Responsive Web Design", body_style)
         ],
         [
-            Paragraph("<b>Backend & APIs:</b>", body_style),
-            Paragraph("Node.js Basics, Express.js Concepts, RESTful APIs, JSON, LocalStorage & State Handling", body_style)
+            Paragraph("<b>Programming &amp; APIs:</b>", body_style),
+            Paragraph("Python, Node.js Basics, Express.js Concepts, RESTful APIs, JSON, LocalStorage &amp; State Handling", body_style)
         ],
         [
             Paragraph("<b>Frameworks & UI:</b>", body_style),
@@ -253,7 +253,7 @@ def create_cv(filename):
     story.append(Paragraph("EXPERIENCE &amp; DEVELOPMENT JOURNEY", section_heading))
     
     exp1_head = Table([
-        [Paragraph("<b>Full Stack Developer &amp; Project Builder</b> &nbsp;|&nbsp; Freelance &amp; Independent", item_title), Paragraph("2023 &ndash; Present", item_date)]
+        [Paragraph("<b>Full Stack Developer &amp; Project Builder</b> &nbsp;|&nbsp; Freelance &amp; Independent", item_title), Paragraph("2026 &ndash; Present", item_date)]
     ], colWidths=[140 * mm, 42 * mm])
     exp1_head.setStyle(TableStyle([
         ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
@@ -267,7 +267,7 @@ def create_cv(filename):
     story.append(Spacer(1, 2.5))
 
     exp2_head = Table([
-        [Paragraph("<b>Intensive Web &amp; Software Development Training</b> &nbsp;|&nbsp; Self-Directed", item_title), Paragraph("2022 &ndash; 2023", item_date)]
+        [Paragraph("<b>Intensive Web &amp; Software Development Training</b> &nbsp;|&nbsp; Self-Directed", item_title), Paragraph("2025 &ndash; 2026", item_date)]
     ], colWidths=[140 * mm, 42 * mm])
     exp2_head.setStyle(TableStyle([
         ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
@@ -277,14 +277,14 @@ def create_cv(filename):
         ('BOTTOMPADDING', (0, 0), (-1, -1), 0.5),
     ]))
     story.append(exp2_head)
-    story.append(Paragraph("Completed comprehensive training in modern HTML5, advanced CSS layout architectures (Flexbox/Grid), modern JavaScript ES6+, asynchronous programming, DOM APIs, and Git collaborative workflows.", body_style))
+    story.append(Paragraph("Completed comprehensive training in Python, modern HTML5, advanced CSS layout architectures (Flexbox/Grid), modern JavaScript ES6+, Bootstrap, asynchronous programming, DOM APIs, and Git collaborative workflows.", body_style))
     story.append(Spacer(1, 4))
     story.append(HRFlowable(width="100%", thickness=0.5, color=LINE_COLOR, spaceBefore=1, spaceAfter=4))
 
     # 6. Education
     story.append(Paragraph("EDUCATION", section_heading))
     edu_head = Table([
-        [Paragraph("<b>Bachelor of Technology (B.Tech) &ndash; Computer Science &amp; Engineering (CSE)</b>", item_title), Paragraph("Undergraduate", item_date)]
+        [Paragraph("<b>Bachelor of Technology (B.Tech) &ndash; Computer Science &amp; Engineering (CSE Core)</b>", item_title), Paragraph("2026 &ndash; 2030", item_date)]
     ], colWidths=[140 * mm, 42 * mm])
     edu_head.setStyle(TableStyle([
         ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
@@ -294,14 +294,14 @@ def create_cv(filename):
         ('BOTTOMPADDING', (0, 0), (-1, -1), 0.5),
     ]))
     story.append(edu_head)
-    story.append(Paragraph("1st Year Undergraduate Student &nbsp;&bull;&nbsp; Focusing on Data Structures, Algorithms, Software Engineering Principles, and Web Technologies.", body_style))
+    story.append(Paragraph("Malla Reddy Deemed to be University &nbsp;&bull;&nbsp; Undergraduate Student focusing on Data Structures, Algorithms, Software Engineering Principles, and AI/Web Technologies.", body_style))
     story.append(Spacer(1, 4))
     story.append(HRFlowable(width="100%", thickness=0.5, color=LINE_COLOR, spaceBefore=1, spaceAfter=4))
 
     # 7. Selected Highlights & Opportunities
     story.append(Paragraph("SELECTED HIGHLIGHTS", section_heading))
     highlights_html = (
-        "&bull; <b>5+ Real-World Projects:</b> Built responsive web applications optimized for desktop, tablet, and mobile screens.<br/>"
+        "&bull; <b>3+ Real Projects:</b> Built responsive web applications optimized for desktop, tablet, and mobile screens.<br/>"
         "&bull; <b>End-to-End Mindset:</b> Capable of designing intuitive UI/UX frontend interfaces as well as structuring clean backend logic.<br/>"
         "&bull; <b>Code Excellence:</b> Passionate about modular code structure, performance optimization, SEO best practices, and clean architecture."
     )
